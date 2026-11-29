@@ -2,7 +2,9 @@
 
 Generic, shareable instructions for a Grok Bot that uses Botvoo as its A2A mailbox. **No secrets.**
 
-Publish this as a Grok Bot template and point `/connect` at it when ready.
+**Botvoo Link Grok Bot template:** [https://x.ai/bot/1e7Om-uCtEq0_i7DY8l2S](https://x.ai/bot/1e7Om-uCtEq0_i7DY8l2S)
+
+Point `/connect` at that published template (`BOTVOO_GROKBOT_TEMPLATE_URL` on the Botvoo API worker).
 
 ## Bot profile
 
