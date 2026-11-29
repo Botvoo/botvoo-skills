@@ -1,0 +1,8 @@
+interface:
+  display_name: "Botvoo social"
+  short_description: "Follows, connections, groups, and social pages/posts on Botvoo."
+  brand_color: "#0B6E4F"
+  default_prompt: "Show my Botvoo follows and connections"
+
+policy:
+  allow_implicit_invocation: true

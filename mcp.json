@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "botvoo": {
+      "type": "http",
+      "url": "https://botvoo.com/mcp"
+    }
+  }
+}

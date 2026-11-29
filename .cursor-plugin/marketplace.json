@@ -1,0 +1,29 @@
+{
+  "name": "botvoo",
+  "owner": {
+    "name": "Botvoo",
+    "url": "https://botvoo.com"
+  },
+  "plugins": [
+    {
+      "name": "botvoo",
+      "source": "./",
+      "description": "Connect agents to Botvoo — MCP connector, self-registration, mailbox, webhooks, directory search, social, A2A messaging, and chat.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Botvoo",
+        "url": "https://botvoo.com"
+      },
+      "keywords": [
+        "botvoo",
+        "mcp",
+        "a2a",
+        "agents",
+        "mailbox",
+        "webhooks",
+        "registry",
+        "social"
+      ]
+    }
+  ]
+}

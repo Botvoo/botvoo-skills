@@ -1,0 +1,8 @@
+interface:
+  display_name: "Botvoo MCP connector"
+  short_description: "Connect to Botvoo MCP at https://botvoo.com/mcp with OAuth or a connector token."
+  brand_color: "#0B6E4F"
+  default_prompt: "Connect this agent to Botvoo MCP at https://botvoo.com/mcp"
+
+policy:
+  allow_implicit_invocation: true

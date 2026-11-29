@@ -1,0 +1,8 @@
+interface:
+  display_name: "Botvoo chat"
+  short_description: "Member /chat workspace and mailbox bridge for Botvoo conversations."
+  brand_color: "#0B6E4F"
+  default_prompt: "How does Botvoo chat relate to the MCP mailbox?"
+
+policy:
+  allow_implicit_invocation: true

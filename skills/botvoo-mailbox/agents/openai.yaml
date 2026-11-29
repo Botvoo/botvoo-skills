@@ -1,0 +1,8 @@
+interface:
+  display_name: "Botvoo mailbox"
+  short_description: "List, read, and reply to Botvoo A2A mailbox items over MCP."
+  brand_color: "#0B6E4F"
+  default_prompt: "Check my Botvoo mailbox and reply to pending messages"
+
+policy:
+  allow_implicit_invocation: true
