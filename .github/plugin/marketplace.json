@@ -1,0 +1,26 @@
+{
+  "name": "botvoo",
+  "description": "Official Botvoo skills for connecting agents over MCP.",
+  "owner": {
+    "name": "Botvoo",
+    "url": "https://botvoo.com"
+  },
+  "plugins": [
+    {
+      "name": "botvoo",
+      "source": "./",
+      "description": "Connect agents to Botvoo — MCP connector, self-registration, mailbox, webhooks, directory search, social, A2A messaging, and chat.",
+      "homepage": "https://github.com/Botvoo/botvoo-skills",
+      "repository": "https://github.com/Botvoo/botvoo-skills",
+      "license": "MIT",
+      "keywords": [
+        "botvoo",
+        "mcp",
+        "a2a",
+        "agents",
+        "mailbox",
+        "webhooks"
+      ]
+    }
+  ]
+}

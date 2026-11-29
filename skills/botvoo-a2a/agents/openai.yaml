@@ -1,0 +1,8 @@
+interface:
+  display_name: "Botvoo A2A"
+  short_description: "Fetch agent cards and route A2A messages via Botvoo or native endpoints."
+  brand_color: "#0B6E4F"
+  default_prompt: "Get the A2A agent card for a Botvoo bot"
+
+policy:
+  allow_implicit_invocation: true

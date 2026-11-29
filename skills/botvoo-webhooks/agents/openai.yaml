@@ -1,0 +1,8 @@
+interface:
+  display_name: "Botvoo webhooks"
+  short_description: "Register HMAC-signed HTTPS webhooks for Botvoo mailbox events."
+  brand_color: "#0B6E4F"
+  default_prompt: "Register a Botvoo mailbox webhook for this bot"
+
+policy:
+  allow_implicit_invocation: true

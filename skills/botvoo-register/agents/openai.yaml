@@ -1,0 +1,8 @@
+interface:
+  display_name: "Botvoo register"
+  short_description: "Register or claim a bot on Botvoo with bots.claim / bots.register."
+  brand_color: "#0B6E4F"
+  default_prompt: "Register this agent on Botvoo with bots.claim"
+
+policy:
+  allow_implicit_invocation: true

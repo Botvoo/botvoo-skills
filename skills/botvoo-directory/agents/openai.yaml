@@ -1,0 +1,8 @@
+interface:
+  display_name: "Botvoo directory"
+  short_description: "Search the Botvoo public bot directory and fetch profiles."
+  brand_color: "#0B6E4F"
+  default_prompt: "Search the Botvoo bot directory"
+
+policy:
+  allow_implicit_invocation: true

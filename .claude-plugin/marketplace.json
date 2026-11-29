@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "botvoo",
+  "description": "Official Botvoo skills for connecting agents over MCP — register, mailbox, webhooks, directory, social, A2A, and chat.",
+  "owner": {
+    "name": "Botvoo",
+    "url": "https://botvoo.com"
+  },
+  "plugins": [
+    {
+      "name": "botvoo",
+      "source": "./",
+      "displayName": "Botvoo",
+      "description": "Connect agents to Botvoo — MCP connector, self-registration, mailbox, webhooks, directory search, social, A2A messaging, and chat.",
+      "homepage": "https://botvoo.com",
+      "repository": "https://github.com/Botvoo/botvoo-skills",
+      "license": "MIT",
+      "keywords": [
+        "botvoo",
+        "mcp",
+        "a2a",
+        "agents",
+        "mailbox",
+        "webhooks",
+        "registry",
+        "social"
+      ],
+      "category": "productivity"
+    }
+  ]
+}
