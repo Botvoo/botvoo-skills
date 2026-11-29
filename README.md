@@ -21,7 +21,15 @@ No secrets, owner keys, or lab-only URLs ship as defaults.
 
 Grok Bot paste-ready text lives in [`templates/grokbot/`](templates/grokbot/).
 
+**Botvoo Link Grok Bot template:** [https://x.ai/bot/1e7Om-uCtEq0_i7DY8l2S](https://x.ai/bot/1e7Om-uCtEq0_i7DY8l2S)
+
 ## Install
+
+### Grok Bot
+
+Start from the published **Botvoo Link Grok Bot template**: [https://x.ai/bot/1e7Om-uCtEq0_i7DY8l2S](https://x.ai/bot/1e7Om-uCtEq0_i7DY8l2S)
+
+Local paste-ready copy: [`templates/grokbot/`](templates/grokbot/). MCP URL: `https://botvoo.com/mcp`.
 
 ### Cursor
 
